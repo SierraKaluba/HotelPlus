@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "HotelPlus",
+    "slug": "HotelPlus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "hotelplus",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon"
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "package": "com.skylo.hotelplus"
+    },
+    "web": {
+      "output": "server"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": {
+            "web": false
+          }
+        }
+      ],
+      "expo-splash-screen",
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "236283157595",
+    "firebase_url": "https://interro-lpm-sierra-default-rtdb.firebaseio.com",
+    "project_id": "interro-lpm-sierra",
+    "storage_bucket": "interro-lpm-sierra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236283157595:android:2f5035b97772c58c13f37e",
+        "android_client_info": {
+          "package_name": "com.skylo.hotelplus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "236283157595-d8mqnig3m46odcd5et132lgl9qj209a4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRPYDvPYSs7dhpeaFmajbCdiOmK9YU85w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "236283157595-d8mqnig3m46odcd5et132lgl9qj209a4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

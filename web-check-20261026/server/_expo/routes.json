@@ -1,0 +1,113 @@
+{
+  "apiRoutes": [],
+  "htmlRoutes": [
+    {
+      "file": "./(tabs)/index.tsx",
+      "page": "/(tabs)/index",
+      "namedRegex": "^(?:/\\(tabs\\))?(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-ecba802fa46ef14cf868601d89657d3a.js",
+          "/_expo/static/js/web/_layout-385de9d234425647c75f7c7ba5b40ef3.js",
+          "/_expo/static/js/web/index-d56ce3e221ca4ab2132a482a918192b5.js"
+        ]
+      }
+    },
+    {
+      "file": "./(tabs)/cards.tsx",
+      "page": "/(tabs)/cards",
+      "namedRegex": "^(?:/\\(tabs\\))?/cards(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-ecba802fa46ef14cf868601d89657d3a.js",
+          "/_expo/static/js/web/_layout-385de9d234425647c75f7c7ba5b40ef3.js",
+          "/_expo/static/js/web/cards-e2110cc9860495a06fa3e9228c336e73.js"
+        ]
+      }
+    },
+    {
+      "file": "./(tabs)/profile.tsx",
+      "page": "/(tabs)/profile",
+      "namedRegex": "^(?:/\\(tabs\\))?/profile(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-ecba802fa46ef14cf868601d89657d3a.js",
+          "/_expo/static/js/web/_layout-385de9d234425647c75f7c7ba5b40ef3.js",
+          "/_expo/static/js/web/profile-fed6ccc6054653699e07632bfbb8a2c9.js"
+        ]
+      }
+    },
+    {
+      "file": "expo-router/build/views/Sitemap.js",
+      "page": "/_sitemap",
+      "namedRegex": "^/_sitemap(?:/)?$",
+      "routeKeys": {},
+      "generated": true,
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-ecba802fa46ef14cf868601d89657d3a.js"
+        ]
+      }
+    },
+    {
+      "file": "./(tabs)/add-funds.tsx",
+      "page": "/(tabs)/add-funds",
+      "namedRegex": "^(?:/\\(tabs\\))?/add\\-funds(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-ecba802fa46ef14cf868601d89657d3a.js",
+          "/_expo/static/js/web/_layout-385de9d234425647c75f7c7ba5b40ef3.js",
+          "/_expo/static/js/web/add-funds-7f8c3ef74785be3937bd9fe12a18b45a.js"
+        ]
+      }
+    },
+    {
+      "file": "./(tabs)/transactions.tsx",
+      "page": "/(tabs)/transactions",
+      "namedRegex": "^(?:/\\(tabs\\))?/transactions(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-ecba802fa46ef14cf868601d89657d3a.js",
+          "/_expo/static/js/web/_layout-385de9d234425647c75f7c7ba5b40ef3.js",
+          "/_expo/static/js/web/transactions-015a1339e37c5048f8724b31fb4cc0a9.js"
+        ]
+      }
+    }
+  ],
+  "notFoundRoutes": [
+    {
+      "file": "expo-router/build/views/Unmatched.js",
+      "page": "/+not-found",
+      "namedRegex": "^(?:/(?<notfound>.+?))?(?:/)?$",
+      "routeKeys": {
+        "notfound": "not-found"
+      },
+      "generated": true
+    }
+  ],
+  "redirects": [],
+  "rewrites": [],
+  "assets": {
+    "css": [],
+    "js": [
+      "/_expo/static/js/web/__expo-metro-runtime-97703ae02682710149335928b974f18d.js",
+      "/_expo/static/js/web/__common-6c42314cf9c35f35f7be33bbe0d1c59e.js",
+      "/_expo/static/js/web/entry-f72d3819688da4cbeb9edef655fb69da.js"
+    ]
+  },
+  "rendering": {
+    "mode": "ssr",
+    "file": "_expo/server/render.js"
+  }
+}

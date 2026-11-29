@@ -1,0 +1,54 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "hotels": {
+      "$hotelId": {
+        "profile": {
+          ".read": "auth != null",
+          ".write": "auth != null && auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier'"
+        },
+        "rooms": {
+          ".read": "auth != null",
+          "$roomId": {
+            ".write": "auth != null && auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier'"
+          }
+        },
+        "reservations": {
+          ".read": "auth != null && auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier'",
+          "$reservationId": {
+            ".write": "auth != null && ((newData.exists() && newData.child('clientId').val() === auth.uid && newData.child('status').val() === 'pending') || (auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier' && data.child('clientId').exists() && newData.child('clientId').val() === data.child('clientId').val() && newData.child('id').val() === data.child('id').val()))"
+          }
+        }
+      }
+    },
+    "publicHotels": {
+      ".read": true,
+      "$hotelId": {
+        ".write": "auth != null && auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier'",
+        "profile": {
+          ".write": "auth != null && auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier'"
+        },
+        "rooms": {
+          "$roomId": {
+            ".write": "auth != null && auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier'"
+          }
+        }
+      }
+    },
+    "hotelRequests": {
+      "$hotelId": {
+        ".read": "auth != null && auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier'",
+        "$reservationId": {
+          ".write": "auth != null && ((newData.exists() && newData.child('clientId').val() === auth.uid && newData.child('status').val() === 'pending' && root.child('hotels').child($hotelId).child('profile').child('name').exists()) || (auth.uid === $hotelId && root.child('users').child(auth.uid).child('profile').child('accountType').val() === 'hotelier' && data.child('clientId').exists() && newData.child('clientId').val() === data.child('clientId').val() && newData.child('id').val() === data.child('id').val()))"
+        }
+      }
+    }
+  }
+}
